@@ -8,7 +8,7 @@
 A modular, interactive command-line gaming arcade written in Python. Features five classic mini-games (Hangman, Stone Paper Scissors, Number Guesser, Coin Flipper, and Dice Roller) connected by a unified virtual currency staking loop and ASCII graphics.
 
 Live App / Demo: [https://shivammahajan.com/Gamehub/](https://shivammahajan.com/Gamehub/)  
-Portfolio Architecture: [https://shivammahajan.com/projects/](https://shivammahajan.com/projects/)
+**Case study:** [Python arcade game state case study](https://shivammahajan.com/projects/python-game-arcade/)
 
 ---
 
